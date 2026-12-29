@@ -14,9 +14,9 @@
 
 #include<iostream>
 using namespace std;
-
 int main() {
     int n;
+    cout<<"Enter Number: ";
     cin>>n;
     for(int row=1;row<=n;row++) {
         for(int col=1;col<=n-(row-1);col++) {
@@ -29,11 +29,10 @@ int main() {
             cout<<" "<<" ";
         }
         for(int col=n;col>=row;col--) {
-            cout<<'-'<<" ";
+            cout<<row<<" ";
            }
         cout<<'\n';
     }
-
      for(int row=1;row<=n;row++) {
         for(int col=n;col>=n-(row-1);col--) {
             cout<<col<<" ";
@@ -50,6 +49,5 @@ int main() {
         }
         cout<<'\n';
     }
-
     return 0;
 }
